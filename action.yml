@@ -64,7 +64,7 @@ runs:
     - name: Checkout reeve source
       uses: actions/checkout@v6
       with:
-        repository: FynxLabs/reeve
+        repository: lucasr-psq/reeve
         # Build from the ref the action was called with (github.action_ref) so
         # a pinned @master / @v1.2.3 builds that exact source. Empty action_ref
         # (e.g. local ./ use) falls back to the default branch.
